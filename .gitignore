@@ -1,0 +1,23 @@
+
+# Virtual environments
+venv/
+myenv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Saved model exports / temporary files
+*.pkl
+
+# Environment secrets (if ever added)
+.env
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
